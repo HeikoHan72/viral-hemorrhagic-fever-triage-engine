@@ -1,5 +1,7 @@
 # Viral Hemorrhagic Fever Triage Engine
 
+![Viral Hemorrhagic Fever Triage Engine](docs/Stimmungsbild_Ebola.png)
+
 Triage support for viral hemorrhagic fever (Dengue, Malaria, Ebola) from routine clinical and
 laboratory values - and an audit of why the original course project reached 100 % accuracy.
 
@@ -162,7 +164,7 @@ scripts/       Part B, step by step (01-06)
 pipeline/      Part A, original project (scripts, plots, generated tables)
 results/       numbers (JSON) and figures produced by scripts/
 data/raw/      raw data, unchanged
-docs/          original project documentation (PDF)
+docs/          original project documentation (PDF), project image
 DATA.md        sources, licenses, data quality, known limitations
 ```
 
