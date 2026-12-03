@@ -17,6 +17,9 @@ venv/
 *.log
 data/processed/
 
+# Downloaded archives (license of the Dengue ZIP is unconfirmed, see DATA.md)
+*.zip
+
 # Office/editor lock and temp files
 .~lock.*
 ~$*
