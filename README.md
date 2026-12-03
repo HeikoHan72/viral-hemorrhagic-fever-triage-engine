@@ -174,7 +174,7 @@ Sources, licenses and known problems of each file are in [`DATA.md`](DATA.md). I
 |---|---|---|
 | Dengue | Mendeley Data, DOI 10.17632/673swz9tb4.1 | CC BY 4.0 |
 | Malaria (Bangladesh) | Mendeley Data, DOI 10.17632/t8n3z7s89h.4 | CC BY 4.0 |
-| Ebola | Kenema Government Hospital, Sierra Leone 2014 (mirador/ebola-data 1.4, Zenodo DOI 10.5281/zenodo.14565) | Public Domain |
+| Ebola | Kenema Government Hospital, Sierra Leone 2014 (mirador/ebola-data 1.4, Zenodo DOI 10.5281/zenodo.14565); Schieffelin et al., N Engl J Med 2014, doi:10.1056/NEJMoa1411680 | Public Domain |
 | Malaria (Burkina Faso) | Dryad / Zenodo 4541793; Post et al., PLoS Negl Trop Dis 2021, doi:10.1371/journal.pntd.0009187 | CC0 |
 
 ## Limitations

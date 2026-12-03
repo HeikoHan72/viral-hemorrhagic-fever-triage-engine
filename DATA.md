@@ -9,7 +9,7 @@ All raw files are stored unchanged in `data/raw/`. Derived files are written to
 | Malaria | `malaria_data.csv` | Health centres in Bangladesh (Daffodil International University) | 2,190 in this file (1,068 positive, 1,122 negative) | CC BY 4.0 |
 | Ebola (laboratory test) | `ebola_kenema/` (3 files) | Kenema Government Hospital, Sierra Leone, 2014 | 141 patients with laboratory samples, 78 usable for the test (48 positive, 30 negative) | Zenodo: Other (Public Domain) |
 | Malaria (second cohort) | `IMS_DRYAD-2.xlsx` | Nanoro, Burkina Faso (Clinical Research Unit of Nanoro) | 914 febrile patients, 244 microscopy-positive | CC0 |
-| Ebola (symptoms, audit only) | `ebola_data.csv` | same release, derived file | 112 rows from 31 patients, all Ebola-positive | as above |
+| Ebola (symptoms, audit only) | `ebola_data.csv` | same release, derived file | 112 rows from 31 patients, all with patient status Ebola-positive (per-sample PCR: 68 positive, 44 negative) | as above |
 
 ## Dengue
 
@@ -57,8 +57,12 @@ result written as `Positive` (capitalised); the loader normalises case.
 Ebola virus disease patient data collected in 2014 (mirador/ebola-data, release 1.4), based on the
 Kenema Government Hospital data of the Sierra Leone Ebola outbreak.
 https://github.com/mirador/ebola-data/releases/tag/1.4 - Zenodo DOI 10.5281/zenodo.14565, license
-listed as "Other (Public Domain)". The citation of the original study (Gire et al., Science 2014)
-is still to be added to `CITATION.cff`.
+listed as "Other (Public Domain)". The clinical data belong to the Kenema study published as
+Schieffelin J.S. et al., "Clinical illness and outcomes in patients with Ebola in Sierra Leone",
+N Engl J Med 2014;371:2092-2100, doi:10.1056/NEJMoa1411680 (the file names refer to Schieffelin; the
+paper reports 106 patients with diagnosed Ebola virus disease, the demographics file lists 106
+positive). The release's own citation request was not available for checking; the paper above is
+cited in `CITATION.cff`.
 
 Three files of the release's `sources/csv/` folder are used (`data/raw/ebola_kenema/`):
 
@@ -71,7 +75,9 @@ Three files of the release's `sources/csv/` folder are used (`data/raw/ebola_ken
 ### Why not `ebola_data.csv`
 
 That file (112 rows, 31 patients) is a derived table of Ebola-positive patients with admission
-symptoms. It contains **no** Ebola-negative patient, so it cannot serve as an exclusion test. Symptoms
+symptoms. It contains **no** Ebola-negative patient (the patient status `Ebola_dem` is positive in
+all 112 rows; only the per-sample PCR column has 44 negative rows, and the pooled table of the
+original project used the 68 PCR-positive rows), so it cannot serve as an exclusion test. Symptoms
 exist in the release only for Ebola-positive patients (46 admission records, 2 of them PCR-negative
 at admission), therefore the Ebola test uses laboratory values. The symptom file is only used in the
 leakage audit (`scripts/02_leakage_audit.py`).
@@ -105,10 +111,13 @@ leakage audit (`scripts/02_leakage_audit.py`).
 
 ## Malaria, second cohort (Burkina Faso)
 
-Differentiating causes of febrile illness in Burkina Faso: data from an accuracy study of the
-Infection Manager System (IMS), procalcitonin and CRP. Dryad / Zenodo record 4541793, version 1,
-published 2021-02-15, license CC0 1.0. https://zenodo.org/records/4541793
-Study: Post A. et al., PLoS Negl Trop Dis 2021;15(3):e0009187, doi:10.1371/journal.pntd.0009187
+Differentiating causes of febrile illness in Burkina Faso: data from an accuracy study comparing
+gold standard culture techniques with a haemocytometry based algorithm (IMS), procalcitonin (PCT)
+and C-reactive protein (CRP). Dryad / Zenodo record 4541793, version 1, published 2021-02-15,
+license CC0 1.0. https://zenodo.org/records/4541793
+Study: Post A. et al., "Infection Manager System (IMS) as a new hemocytometry-based bacteremia
+detection tool: A diagnostic accuracy study in a malaria-endemic area of Burkina Faso",
+PLoS Negl Trop Dis 2021;15(3):e0009187, doi:10.1371/journal.pntd.0009187
 (registration NCT02669823). File `IMS_DRYAD-2.xlsx`, md5 `9931072261f3666527db8421cbaca9f9`,
 sheets `Data` (914 patients, 129 columns) and `Legend`. The file is a subset of the study data.
 

@@ -1,0 +1,173 @@
+cff-version: 1.2.0
+message: If you use this repository, please cite it as below.
+title: 'VHF Triage Engine: leakage audit and per-disease exclusion tests for Dengue, Malaria and Ebola'
+type: software
+authors:
+- family-names: Han
+  given-names: Heiko
+version: 0.1.0
+license: MIT
+repository-code: https://github.com/HeikoHan72/vhf-triage-engine
+keywords:
+- machine learning
+- data leakage
+- clinical triage
+- viral haemorrhagic fever
+references:
+- type: article
+  title: Clinical illness and outcomes in patients with Ebola in Sierra Leone
+  authors:
+  - family-names: Schieffelin
+    given-names: John S.
+  - family-names: Shaffer
+    given-names: Jeffrey G.
+  - family-names: Goba
+    given-names: Augustine
+  - family-names: Gbakie
+    given-names: Michael
+  - family-names: Gire
+    given-names: Stephen K.
+  - family-names: Colubri
+    given-names: Andres
+  - family-names: Sealfon
+    given-names: Rachel S.G.
+  - family-names: Kanneh
+    given-names: Lansana
+  - family-names: Moigboi
+    given-names: Alex
+  - family-names: Momoh
+    given-names: Mambu
+  - family-names: Fullah
+    given-names: Mohammed
+  - family-names: Moses
+    given-names: Lina M.
+  - family-names: Brown
+    given-names: Bethany L.
+  - family-names: Andersen
+    given-names: Kristian G.
+  - family-names: Winnicki
+    given-names: Sarah
+  - family-names: Schaffner
+    given-names: Stephen F.
+  - family-names: Park
+    given-names: Daniel John
+  - family-names: Yozwiak
+    given-names: Nathan L.
+  - family-names: Jiang
+    given-names: Pan-Pan
+  - family-names: Kargbo
+    given-names: David
+  - family-names: Jalloh
+    given-names: Simbirie
+  - family-names: Fonnie
+    given-names: Mbalu
+  - family-names: Sinnah
+    given-names: Vandi
+  - family-names: French
+    given-names: Issa
+  - family-names: Kovoma
+    given-names: Alice
+  - family-names: Kamara
+    given-names: Fatima K.
+  - family-names: Tucker
+    given-names: Veronica
+  - family-names: Konuwa
+    given-names: Edwin
+  - family-names: Sellu
+    given-names: Josephine
+  - family-names: Mustapha
+    given-names: Ibrahim
+  - family-names: Foday
+    given-names: Momoh
+  - family-names: Yillah
+    given-names: Mohamed
+  - family-names: Kanneh
+    given-names: Franklyn
+  - family-names: Saffa
+    given-names: Sidiki
+  - family-names: Massally
+    given-names: James L.B.
+  - family-names: Boisen
+    given-names: Matt L.
+  - family-names: Branco
+    given-names: Luis M.
+  - family-names: Vandi
+    given-names: Mohamed A.
+  - family-names: Grant
+    given-names: Donald S.
+  - family-names: Happi
+    given-names: Christian
+  - family-names: Gevao
+    given-names: Sahr M.
+  - family-names: Fletcher
+    given-names: Thomas E.
+  - family-names: Fowler
+    given-names: Robert A.
+  - family-names: Bausch
+    given-names: Daniel G.
+  - family-names: Sabeti
+    given-names: Pardis C.
+  - family-names: Khan
+    given-names: S. Humarr
+  - family-names: Garry
+    given-names: Robert F.
+  - name: KGH Lassa Fever Program
+  - name: Viral Hemorrhagic Fever Consortium
+  - name: WHO Clinical Response Team
+  journal: New England Journal of Medicine
+  volume: 371
+  issue: 22
+  start: 2092
+  end: 2100
+  year: 2014
+  doi: 10.1056/NEJMoa1411680
+  notes: Source study of the Kenema Ebola data (data/raw/ebola_kenema).
+- type: article
+  title: 'Infection Manager System (IMS) as a new hemocytometry-based bacteremia detection tool: A diagnostic accuracy
+    study in a malaria-endemic area of Burkina Faso'
+  authors:
+  - family-names: Post
+    given-names: Annelies
+  - family-names: Kaboré
+    given-names: Berenger
+  - family-names: Bognini
+    given-names: Joel
+  - family-names: Diallo
+    given-names: Salou
+  - family-names: Lompo
+    given-names: Palpouguini
+  - family-names: Kam
+    given-names: Basile
+  - family-names: Herssens
+    given-names: Natacha
+  - family-names: van Opzeeland
+    given-names: Fred
+  - family-names: van der Gaast-de Jongh
+    given-names: Christa E.
+  - family-names: Langereis
+    given-names: Jeroen D.
+  - family-names: de Jonge
+    given-names: Marien I.
+  - family-names: Rahamat-Langendoen
+    given-names: Janette
+  - family-names: Bousema
+    given-names: Teun
+  - family-names: Wertheim
+    given-names: Heiman
+  - family-names: Sauerwein
+    given-names: Robert W.
+  - family-names: Tinto
+    given-names: Halidou
+  - family-names: Jacobs
+    given-names: Jan
+  - family-names: de Mast
+    given-names: Quirijn
+  - family-names: van der Ven
+    given-names: Andre J.
+  journal: PLoS Neglected Tropical Diseases
+  volume: 15
+  issue: 3
+  start: e0009187
+  year: 2021
+  doi: 10.1371/journal.pntd.0009187
+  notes: Source study of the Burkina Faso data (data/raw/IMS_DRYAD-2.xlsx).

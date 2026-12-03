@@ -25,7 +25,13 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 from vhf_triage.config import DENGUE, SOURCES  # noqa: E402
-from vhf_triage.data import build_ebola_lab_table, load_all, load_ebola_labs, load_source, to_binary  # noqa: E402
+from vhf_triage.data import (  # noqa: E402
+    build_ebola_lab_table,
+    load_all,
+    load_ebola_labs,
+    load_source,
+    to_binary,
+)
 
 # %% BLOCK 1: Alle drei Quellen laden
 # =============================================================================
