@@ -1,6 +1,6 @@
-# VHF Triage Engine
+# Viral Hemorrhagic Fever Triage Engine
 
-Triage support for viral haemorrhagic fever (Dengue, Malaria, Ebola) from routine clinical and
+Triage support for viral hemorrhagic fever (Dengue, Malaria, Ebola) from routine clinical and
 laboratory values - and an audit of why the original course project reached 100 % accuracy.
 
 This repository has two parts:
@@ -125,8 +125,8 @@ is reproduced unchanged and contains some hard-coded text values.
 ## Quick start
 
 ```bash
-git clone https://github.com/HeikoHan72/vhf-triage-engine.git
-cd vhf-triage-engine
+git clone https://github.com/HeikoHan72/viral-hemorrhagic-fever-triage-engine.git
+cd viral-hemorrhagic-fever-triage-engine
 python -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"
 ```

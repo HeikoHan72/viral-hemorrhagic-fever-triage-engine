@@ -3,7 +3,7 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "vhf-triage-engine"
+name = "viral-hemorrhagic-fever-triage-engine"
 version = "0.1.0"
 description = "Per-disease exclusion tests (Dengue, Malaria, Ebola) with an explicit 'not assessable' state instead of guessing."
 readme = "README.md"

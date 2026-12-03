@@ -1,18 +1,18 @@
 cff-version: 1.2.0
 message: If you use this repository, please cite it as below.
-title: 'VHF Triage Engine: leakage audit and per-disease exclusion tests for Dengue, Malaria and Ebola'
+title: 'Viral Hemorrhagic Fever Triage Engine: leakage audit and per-disease exclusion tests for Dengue, Malaria and Ebola'
 type: software
 authors:
 - family-names: Han
   given-names: Heiko
 version: 0.1.0
 license: MIT
-repository-code: https://github.com/HeikoHan72/vhf-triage-engine
+repository-code: https://github.com/HeikoHan72/viral-hemorrhagic-fever-triage-engine
 keywords:
 - machine learning
 - data leakage
 - clinical triage
-- viral haemorrhagic fever
+- viral hemorrhagic fever
 references:
 - type: article
   title: Clinical illness and outcomes in patients with Ebola in Sierra Leone
