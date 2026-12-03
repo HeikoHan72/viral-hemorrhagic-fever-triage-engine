@@ -38,6 +38,10 @@ select = ["E", "F", "I", "B", "UP"]
 [tool.ruff.lint.per-file-ignores]
 # Skripte setzen den Projektpfad vor den Imports (lauffaehig ohne pip install)
 "scripts/*" = ["E402"]
+# pipeline/ is the original course project, kept as written (Part A of the README). Only style rules
+# are relaxed there (line length, import order, unused imports, coding header); everything else,
+# e.g. undefined names or real bugs, is still checked.
+"pipeline/*" = ["E501", "I001", "F401", "UP009"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
