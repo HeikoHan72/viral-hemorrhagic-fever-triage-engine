@@ -2,6 +2,8 @@
 
 ![Viral Hemorrhagic Fever Triage Engine](docs/Stimmungsbild_Ebola.png)
 
+[![CI](https://github.com/HeikoHan72/viral-hemorrhagic-fever-triage-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/HeikoHan72/viral-hemorrhagic-fever-triage-engine/actions/workflows/ci.yml)
+
 Triage support for viral hemorrhagic fever (Dengue, Malaria, Ebola) from routine clinical and
 laboratory values - and an audit of why the original course project reached 100 % accuracy.
 
