@@ -1,0 +1,225 @@
+{
+  "features": [
+    "age_group",
+    "hemoglobin",
+    "wbc",
+    "platelets",
+    "neutrophils",
+    "lymphocytes",
+    "eosinophils"
+  ],
+  "results": {
+    "microscopy": {
+      "rows": 912,
+      "rows_removed_incomplete": 2,
+      "patients": 912,
+      "positives": 243,
+      "negatives": 669,
+      "auc_seed42": 0.7730904796176346,
+      "auc_mean": 0.7740205576777575,
+      "auc_std": 0.0031058950009734713,
+      "at_0.5": {
+        "threshold": 0.5,
+        "sensitivity": 0.4609053497942387,
+        "specificity": 0.8819133034379671,
+        "tp": 112,
+        "fn": 131,
+        "tn": 590,
+        "fp": 79
+      },
+      "at_sens_95": {
+        "target_sensitivity": 0.95,
+        "specificity": 0.23916292974588937,
+        "threshold": 0.018326411023736
+      },
+      "at_sens_99": {
+        "target_sensitivity": 0.99,
+        "specificity": 0.1285500747384155,
+        "threshold": 0.010008670389652252
+      },
+      "nested_per_seed": [
+        {
+          "sensitivity": 0.9958847736625515,
+          "specificity": 0.03587443946188341,
+          "overlooked_cases": 1,
+          "excluded_negatives": 24,
+          "fold_thresholds": [
+            0.0024570124223828316,
+            0.00104711321182549,
+            0.0011839765356853604,
+            0.002040665131062269,
+            0.005835328251123428
+          ]
+        },
+        {
+          "sensitivity": 0.9917695473251029,
+          "specificity": 0.053811659192825115,
+          "overlooked_cases": 2,
+          "excluded_negatives": 36,
+          "fold_thresholds": [
+            0.002401722827926278,
+            0.004436742514371872,
+            0.0004004579968750477,
+            0.0012107009533792734,
+            0.0066278730519115925
+          ]
+        },
+        {
+          "sensitivity": 1.0,
+          "specificity": 0.017937219730941704,
+          "overlooked_cases": 0,
+          "excluded_negatives": 12,
+          "fold_thresholds": [
+            0.001642495859414339,
+            0.001708734198473394,
+            0.0012343251146376133,
+            0.0044052922166883945,
+            0.001626988174393773
+          ]
+        },
+        {
+          "sensitivity": 1.0,
+          "specificity": 0.02092675635276532,
+          "overlooked_cases": 0,
+          "excluded_negatives": 14,
+          "fold_thresholds": [
+            0.0018031509825959802,
+            0.0015173726715147495,
+            0.00410657562315464,
+            0.0017922497354447842,
+            0.00035704977926798165
+          ]
+        },
+        {
+          "sensitivity": 0.9958847736625515,
+          "specificity": 0.03288490284005979,
+          "overlooked_cases": 1,
+          "excluded_negatives": 22,
+          "fold_thresholds": [
+            0.00407527107745409,
+            0.0019043521024286747,
+            0.0013703658478334546,
+            0.0022407753858715296,
+            0.00272226519882679
+          ]
+        }
+      ]
+    },
+    "pcr": {
+      "rows": 904,
+      "rows_removed_incomplete": 2,
+      "patients": 904,
+      "positives": 399,
+      "negatives": 505,
+      "auc_seed42": 0.6720861559840196,
+      "auc_mean": 0.6818025261172733,
+      "auc_std": 0.010328713894475025,
+      "at_0.5": {
+        "threshold": 0.5,
+        "sensitivity": 0.5538847117794486,
+        "specificity": 0.7049504950495049,
+        "tp": 221,
+        "fn": 178,
+        "tn": 356,
+        "fp": 149
+      },
+      "at_sens_95": {
+        "target_sensitivity": 0.95,
+        "specificity": 0.07128712871287124,
+        "threshold": 0.06899728626012802
+      },
+      "at_sens_99": {
+        "target_sensitivity": 0.99,
+        "specificity": 0.00990099009900991,
+        "threshold": 0.01602334901690483
+      },
+      "nested_per_seed": [
+        {
+          "sensitivity": 0.9949874686716792,
+          "specificity": 0.005940594059405941,
+          "overlooked_cases": 2,
+          "excluded_negatives": 3,
+          "fold_thresholds": [
+            0.007395579479634762,
+            0.018223172053694725,
+            0.006906552240252495,
+            0.016990000382065773,
+            0.017503980547189713
+          ]
+        },
+        {
+          "sensitivity": 0.9849624060150376,
+          "specificity": 0.005940594059405941,
+          "overlooked_cases": 6,
+          "excluded_negatives": 3,
+          "fold_thresholds": [
+            0.02956591546535492,
+            0.01921217516064644,
+            0.011970676481723785,
+            0.023959042504429817,
+            0.011382777243852615
+          ]
+        },
+        {
+          "sensitivity": 0.9824561403508771,
+          "specificity": 0.009900990099009901,
+          "overlooked_cases": 7,
+          "excluded_negatives": 5,
+          "fold_thresholds": [
+            0.01088139321655035,
+            0.01335803885012865,
+            0.02763168141245842,
+            0.008241299539804459,
+            0.01272682286798954
+          ]
+        },
+        {
+          "sensitivity": 0.9974937343358395,
+          "specificity": 0.007920792079207921,
+          "overlooked_cases": 1,
+          "excluded_negatives": 4,
+          "fold_thresholds": [
+            0.016595270484685898,
+            0.017510632053017616,
+            0.013651409186422825,
+            0.012307502329349518,
+            0.014976502396166325
+          ]
+        },
+        {
+          "sensitivity": 0.9949874686716792,
+          "specificity": 0.0039603960396039604,
+          "overlooked_cases": 2,
+          "excluded_negatives": 2,
+          "fold_thresholds": [
+            0.017667926847934723,
+            0.0047379471361637115,
+            0.014421206898987293,
+            0.015306023880839348,
+            0.019486792385578156
+          ]
+        }
+      ]
+    }
+  },
+  "criteria_check": {
+    "microscopy": {
+      "qualified": false,
+      "failed": [
+        "specificity 0.018 < 0.5",
+        "positive patients 243 < 300"
+      ],
+      "sensitivity": 0.9917695473251029,
+      "specificity": 0.017937219730941704
+    },
+    "pcr": {
+      "qualified": false,
+      "failed": [
+        "sensitivity 0.982 < 0.99",
+        "specificity 0.004 < 0.5"
+      ],
+      "sensitivity": 0.9824561403508771,
+      "specificity": 0.0039603960396039604
+    }
+  }
+}
