@@ -107,8 +107,8 @@ AUC of 0.99 is a statement about this file, not about patients. Details in `DATA
 
 ## Part A - original project (`pipeline/`)
 
-The three original scripts run unchanged apart from file paths, plus the original plots and
-dashboard:
+The three original scripts, the original plots and the dashboard, with file paths adapted. The one
+exception is the risk block at the start of script 03, described below:
 
 | Script | Purpose |
 |---|---|
@@ -116,11 +116,14 @@ dashboard:
 | `pipeline/02_EDA - Modeling.py` | Exploratory plots and the three-class XGBoost model (the 100 % / 97 %) |
 | `pipeline/03_Interactive_Dashboard_and_Risk_Analysis.py` | Risk rule and interactive Dash dashboard |
 
-Risk rule of the original project, as implemented in script 03: for Dengue and Malaria,
-platelets <= 140,000 are "Potential Risk (Gray Area)", otherwise "Low Signal / Borderline"; for
-Ebola, AST > 200 is "Precise Diagnosis", AST >= 40 "Potential Risk", otherwise "Low Signal". Missing
-values give "Insufficient Data". This is a heuristic of the original project and is not validated
-here.
+Risk rule (Block 0 of script 03): for Dengue and Malaria, platelets <= 140,000 are "Potential Risk
+(Gray Area)", otherwise "Low Signal / Borderline"; for Ebola, AST > 200 is "Precise Diagnosis",
+AST >= 40 "Potential Risk", otherwise "Low Signal". Missing values give "Insufficient Data".
+The original code for this step was not available. The block was **newly written and reconstructed
+from the original output file** `triage_master_with_risk.csv`, and it reproduces all 1,833 labels of
+that file. The lower AST limit is not determined by those labels (the original file only shows
+"Low Signal" up to AST 39 and "Potential Risk" from AST 93); 40 was chosen. This rule is a
+heuristic and is not validated here.
 
 The original documentation is kept as `docs/Dokumentation - VHF Triage Engine.pdf`. It describes
 the original model **with its leaky numbers**; read it together with the audit above. The dashboard
