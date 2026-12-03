@@ -1,0 +1,28 @@
+{
+  "pooled_rows": 1833,
+  "missingness_only": {
+    "accuracy": 1.0,
+    "balanced_accuracy": 1.0
+  },
+  "pooled_all_features": {
+    "accuracy": 1.0,
+    "balanced_accuracy": 1.0
+  },
+  "pooled_symptoms_only": {
+    "accuracy": 0.9700272479564033,
+    "balanced_accuracy": 0.8665638917437479
+  },
+  "dengue_vs_ebola_rowwise": {
+    "balanced_accuracy": 0.8217360114777619,
+    "f1_ebola": 0.6715328467153284
+  },
+  "dengue_vs_ebola_patientwise": {
+    "balanced_accuracy": 0.5164992826398852,
+    "f1_ebola": 0.08888888888888889
+  },
+  "ebola_overlap_random_split": {
+    "ebola_test_rows": 14,
+    "identical_row_in_train": 7,
+    "same_patient_in_train": 11
+  }
+}
