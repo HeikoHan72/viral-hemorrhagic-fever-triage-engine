@@ -1,0 +1,540 @@
+{
+  "criteria": {
+    "min_sensitivity": 0.99,
+    "min_specificity": 0.5,
+    "min_positive_patients": 300
+  },
+  "threshold_target_sensitivity": 0.99,
+  "post_hoc_threshold_target": 0.995,
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "diseases": {
+    "dengue": {
+      "qualified": false,
+      "basis": "none",
+      "threshold_target": 0.99,
+      "reason": "data source could not be verified as real clinical data (non-rounded counts, near-perfect separation by single measurements, no documented reference test)",
+      "positive_patients": 697,
+      "pre_specified": {
+        "qualified": false,
+        "failed": [
+          "sensitivity 0.984 < 0.99"
+        ],
+        "worst_sensitivity": 0.9842180774748924,
+        "worst_specificity": 0.9781931464174455,
+        "mean_sensitivity": 0.9893830703012914,
+        "overlooked_cases_per_seed": [
+          5,
+          6,
+          8,
+          11,
+          7
+        ],
+        "per_seed": [
+          {
+            "sensitivity": 0.9928263988522238,
+            "specificity": 0.9844236760124611,
+            "overlooked_cases": 5,
+            "excluded_negatives": 316,
+            "fold_thresholds": [
+              0.7898365259170532,
+              0.7523796558380127,
+              0.6778570413589478,
+              0.7926468253135681,
+              0.5808187127113342
+            ]
+          },
+          {
+            "sensitivity": 0.9913916786226685,
+            "specificity": 0.9781931464174455,
+            "overlooked_cases": 6,
+            "excluded_negatives": 314,
+            "fold_thresholds": [
+              0.6810435056686401,
+              0.7826511859893799,
+              0.6784188747406006,
+              0.7819336652755737,
+              0.744866669178009
+            ]
+          },
+          {
+            "sensitivity": 0.9885222381635581,
+            "specificity": 0.9875389408099688,
+            "overlooked_cases": 8,
+            "excluded_negatives": 317,
+            "fold_thresholds": [
+              0.5687974095344543,
+              0.8323888182640076,
+              0.9136219620704651,
+              0.7376904487609863,
+              0.6718454957008362
+            ]
+          },
+          {
+            "sensitivity": 0.9842180774748924,
+            "specificity": 0.9875389408099688,
+            "overlooked_cases": 11,
+            "excluded_negatives": 317,
+            "fold_thresholds": [
+              0.8340264558792114,
+              0.6286200881004333,
+              0.8604374527931213,
+              0.8115252256393433,
+              0.8852837681770325
+            ]
+          },
+          {
+            "sensitivity": 0.9899569583931134,
+            "specificity": 0.9844236760124611,
+            "overlooked_cases": 7,
+            "excluded_negatives": 316,
+            "fold_thresholds": [
+              0.8301026225090027,
+              0.8650647401809692,
+              0.7455321550369263,
+              0.7186289429664612,
+              0.8159013986587524
+            ]
+          }
+        ]
+      },
+      "post_hoc": {
+        "qualified": true,
+        "failed": [],
+        "worst_sensitivity": 0.994261119081779,
+        "worst_specificity": 0.7102803738317757,
+        "mean_sensitivity": 0.9962697274031564,
+        "overlooked_cases_per_seed": [
+          2,
+          3,
+          2,
+          2,
+          4
+        ],
+        "per_seed": [
+          {
+            "sensitivity": 0.9971305595408895,
+            "specificity": 0.8660436137071651,
+            "overlooked_cases": 2,
+            "excluded_negatives": 278,
+            "fold_thresholds": [
+              0.025972891598939896,
+              0.02372523583471775,
+              0.00399824371561408,
+              0.009856880642473698,
+              0.009969281032681465
+            ]
+          },
+          {
+            "sensitivity": 0.9956958393113343,
+            "specificity": 0.7445482866043613,
+            "overlooked_cases": 3,
+            "excluded_negatives": 239,
+            "fold_thresholds": [
+              0.001621986972168088,
+              0.3173716068267822,
+              0.005977054126560688,
+              0.007564734201878309,
+              0.03589043766260147
+            ]
+          },
+          {
+            "sensitivity": 0.9971305595408895,
+            "specificity": 0.7102803738317757,
+            "overlooked_cases": 2,
+            "excluded_negatives": 228,
+            "fold_thresholds": [
+              0.0013752614613622427,
+              0.016453545540571213,
+              0.09966952353715897,
+              0.0015462568262591958,
+              0.009244033135473728
+            ]
+          },
+          {
+            "sensitivity": 0.9971305595408895,
+            "specificity": 0.881619937694704,
+            "overlooked_cases": 2,
+            "excluded_negatives": 283,
+            "fold_thresholds": [
+              0.025796491652727127,
+              0.008272764272987843,
+              0.056983303278684616,
+              0.014630010351538658,
+              0.013428310863673687
+            ]
+          },
+          {
+            "sensitivity": 0.994261119081779,
+            "specificity": 0.8348909657320872,
+            "overlooked_cases": 4,
+            "excluded_negatives": 268,
+            "fold_thresholds": [
+              0.05248237028717995,
+              0.46670594811439514,
+              0.011683976277709007,
+              0.007485507521778345,
+              0.003265117760747671
+            ]
+          }
+        ]
+      }
+    },
+    "malaria": {
+      "qualified": false,
+      "basis": "none",
+      "threshold_target": 0.99,
+      "reason": "sensitivity 0.988 < 0.99; specificity 0.323 < 0.5",
+      "positive_patients": 1068,
+      "pre_specified": {
+        "qualified": false,
+        "failed": [
+          "sensitivity 0.988 < 0.99",
+          "specificity 0.323 < 0.5"
+        ],
+        "worst_sensitivity": 0.9878277153558053,
+        "worst_specificity": 0.3226381461675579,
+        "mean_sensitivity": 0.9917602996254683,
+        "overlooked_cases_per_seed": [
+          13,
+          9,
+          9,
+          4,
+          9
+        ],
+        "per_seed": [
+          {
+            "sensitivity": 0.9878277153558053,
+            "specificity": 0.3511586452762923,
+            "overlooked_cases": 13,
+            "excluded_negatives": 394,
+            "fold_thresholds": [
+              0.08920593559741974,
+              0.05334129184484482,
+              0.08233046531677246,
+              0.06069469451904297,
+              0.07920044660568237
+            ]
+          },
+          {
+            "sensitivity": 0.9915730337078652,
+            "specificity": 0.3449197860962567,
+            "overlooked_cases": 9,
+            "excluded_negatives": 387,
+            "fold_thresholds": [
+              0.08213142305612564,
+              0.06799688935279846,
+              0.05933636054396629,
+              0.08114379644393921,
+              0.046685393899679184
+            ]
+          },
+          {
+            "sensitivity": 0.9915730337078652,
+            "specificity": 0.3270944741532977,
+            "overlooked_cases": 9,
+            "excluded_negatives": 367,
+            "fold_thresholds": [
+              0.07542423903942108,
+              0.051509980112314224,
+              0.06075181066989899,
+              0.06292316317558289,
+              0.038043320178985596
+            ]
+          },
+          {
+            "sensitivity": 0.9962546816479401,
+            "specificity": 0.33511586452762926,
+            "overlooked_cases": 4,
+            "excluded_negatives": 376,
+            "fold_thresholds": [
+              0.037593573331832886,
+              0.05474039912223816,
+              0.06092437356710434,
+              0.05766361206769943,
+              0.06619815528392792
+            ]
+          },
+          {
+            "sensitivity": 0.9915730337078652,
+            "specificity": 0.3226381461675579,
+            "overlooked_cases": 9,
+            "excluded_negatives": 362,
+            "fold_thresholds": [
+              0.06051374599337578,
+              0.03894181177020073,
+              0.06424952298402786,
+              0.04797995463013649,
+              0.04236048832535744
+            ]
+          }
+        ]
+      },
+      "post_hoc": {
+        "qualified": false,
+        "failed": [
+          "specificity 0.278 < 0.5"
+        ],
+        "worst_sensitivity": 0.9934456928838952,
+        "worst_specificity": 0.27807486631016043,
+        "mean_sensitivity": 0.9941947565543071,
+        "overlooked_cases_per_seed": [
+          7,
+          6,
+          7,
+          4,
+          7
+        ],
+        "per_seed": [
+          {
+            "sensitivity": 0.9934456928838952,
+            "specificity": 0.29411764705882354,
+            "overlooked_cases": 7,
+            "excluded_negatives": 330,
+            "fold_thresholds": [
+              0.04734427481889725,
+              0.02946833148598671,
+              0.04881316050887108,
+              0.055310651659965515,
+              0.044386934489011765
+            ]
+          },
+          {
+            "sensitivity": 0.9943820224719101,
+            "specificity": 0.30124777183600715,
+            "overlooked_cases": 6,
+            "excluded_negatives": 338,
+            "fold_thresholds": [
+              0.025441111996769905,
+              0.04494158923625946,
+              0.04420287907123566,
+              0.04760397598147392,
+              0.03481307253241539
+            ]
+          },
+          {
+            "sensitivity": 0.9934456928838952,
+            "specificity": 0.2825311942959002,
+            "overlooked_cases": 7,
+            "excluded_negatives": 317,
+            "fold_thresholds": [
+              0.047348976135253906,
+              0.04214664176106453,
+              0.028025569394230843,
+              0.04708964377641678,
+              0.0219698678702116
+            ]
+          },
+          {
+            "sensitivity": 0.9962546816479401,
+            "specificity": 0.2789661319073084,
+            "overlooked_cases": 4,
+            "excluded_negatives": 313,
+            "fold_thresholds": [
+              0.016689883545041084,
+              0.032328516244888306,
+              0.04209880158305168,
+              0.04083207994699478,
+              0.026217075064778328
+            ]
+          },
+          {
+            "sensitivity": 0.9934456928838952,
+            "specificity": 0.27807486631016043,
+            "overlooked_cases": 7,
+            "excluded_negatives": 312,
+            "fold_thresholds": [
+              0.03186170011758804,
+              0.02453029155731201,
+              0.040697719901800156,
+              0.02119767852127552,
+              0.03319370001554489
+            ]
+          }
+        ]
+      }
+    },
+    "ebola": {
+      "qualified": false,
+      "basis": "none",
+      "threshold_target": 0.99,
+      "reason": "sensitivity 0.959 < 0.99; specificity 0.200 < 0.5; positive patients 48 < 300",
+      "positive_patients": 48,
+      "pre_specified": {
+        "qualified": false,
+        "failed": [
+          "sensitivity 0.959 < 0.99",
+          "specificity 0.200 < 0.5",
+          "positive patients 48 < 300"
+        ],
+        "worst_sensitivity": 0.9594594594594594,
+        "worst_specificity": 0.2,
+        "mean_sensitivity": 0.9783783783783784,
+        "overlooked_cases_per_seed": [
+          1,
+          1,
+          2,
+          1,
+          3
+        ],
+        "per_seed": [
+          {
+            "sensitivity": 0.9864864864864865,
+            "specificity": 0.26666666666666666,
+            "overlooked_cases": 1,
+            "excluded_negatives": 8,
+            "fold_thresholds": [
+              0.021934013813734055,
+              0.18876317143440247,
+              0.02672325074672699,
+              0.017794428393244743,
+              0.021044030785560608
+            ]
+          },
+          {
+            "sensitivity": 0.9864864864864865,
+            "specificity": 0.2,
+            "overlooked_cases": 1,
+            "excluded_negatives": 6,
+            "fold_thresholds": [
+              0.043495386838912964,
+              0.01028008945286274,
+              0.009235280565917492,
+              0.03511705622076988,
+              0.03333653137087822
+            ]
+          },
+          {
+            "sensitivity": 0.972972972972973,
+            "specificity": 0.23333333333333334,
+            "overlooked_cases": 2,
+            "excluded_negatives": 7,
+            "fold_thresholds": [
+              0.009705611504614353,
+              0.030194340273737907,
+              0.07625303417444229,
+              0.010761542245745659,
+              0.08196281641721725
+            ]
+          },
+          {
+            "sensitivity": 0.9864864864864865,
+            "specificity": 0.26666666666666666,
+            "overlooked_cases": 1,
+            "excluded_negatives": 8,
+            "fold_thresholds": [
+              0.054358601570129395,
+              0.015494129620492458,
+              0.019374752417206764,
+              0.014585277996957302,
+              0.017108332365751266
+            ]
+          },
+          {
+            "sensitivity": 0.9594594594594594,
+            "specificity": 0.3,
+            "overlooked_cases": 3,
+            "excluded_negatives": 9,
+            "fold_thresholds": [
+              0.00564146414399147,
+              0.060557857155799866,
+              0.14871259033679962,
+              0.022930080071091652,
+              0.011488372460007668
+            ]
+          }
+        ]
+      },
+      "post_hoc": {
+        "qualified": false,
+        "failed": [
+          "sensitivity 0.959 < 0.99",
+          "specificity 0.200 < 0.5",
+          "positive patients 48 < 300"
+        ],
+        "worst_sensitivity": 0.9594594594594594,
+        "worst_specificity": 0.2,
+        "mean_sensitivity": 0.9783783783783784,
+        "overlooked_cases_per_seed": [
+          1,
+          1,
+          2,
+          1,
+          3
+        ],
+        "per_seed": [
+          {
+            "sensitivity": 0.9864864864864865,
+            "specificity": 0.26666666666666666,
+            "overlooked_cases": 1,
+            "excluded_negatives": 8,
+            "fold_thresholds": [
+              0.021934013813734055,
+              0.18876317143440247,
+              0.02672325074672699,
+              0.017794428393244743,
+              0.021044030785560608
+            ]
+          },
+          {
+            "sensitivity": 0.9864864864864865,
+            "specificity": 0.2,
+            "overlooked_cases": 1,
+            "excluded_negatives": 6,
+            "fold_thresholds": [
+              0.043495386838912964,
+              0.01028008945286274,
+              0.009235280565917492,
+              0.03511705622076988,
+              0.03333653137087822
+            ]
+          },
+          {
+            "sensitivity": 0.972972972972973,
+            "specificity": 0.23333333333333334,
+            "overlooked_cases": 2,
+            "excluded_negatives": 7,
+            "fold_thresholds": [
+              0.009705611504614353,
+              0.030194340273737907,
+              0.07625303417444229,
+              0.010761542245745659,
+              0.08196281641721725
+            ]
+          },
+          {
+            "sensitivity": 0.9864864864864865,
+            "specificity": 0.26666666666666666,
+            "overlooked_cases": 1,
+            "excluded_negatives": 8,
+            "fold_thresholds": [
+              0.054358601570129395,
+              0.015494129620492458,
+              0.019374752417206764,
+              0.014585277996957302,
+              0.017108332365751266
+            ]
+          },
+          {
+            "sensitivity": 0.9594594594594594,
+            "specificity": 0.3,
+            "overlooked_cases": 3,
+            "excluded_negatives": 9,
+            "fold_thresholds": [
+              0.00564146414399147,
+              0.060557857155799866,
+              0.14871259033679962,
+              0.022930080071091652,
+              0.011488372460007668
+            ]
+          }
+        ]
+      }
+    }
+  }
+}
