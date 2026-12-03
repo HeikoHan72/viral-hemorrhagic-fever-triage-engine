@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Tools
+.pytest_cache/
+.ruff_cache/
+.spyproject/
+.ipynb_checkpoints/
+
+# Logs and generated data (created by the scripts, not versioned)
+*.log
+data/processed/
+
+# Office/editor lock and temp files
+.~lock.*
+~$*
+.DS_Store
